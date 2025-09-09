@@ -1,0 +1,14 @@
+D:\VS code\code\LibrarySystem\obj\Debug\net6.0\LibrarySystem.GeneratedMSBuildEditorConfig.editorconfig
+D:\VS code\code\LibrarySystem\obj\Debug\net6.0\LibrarySystem.AssemblyInfoInputs.cache
+D:\VS code\code\LibrarySystem\obj\Debug\net6.0\LibrarySystem.AssemblyInfo.cs
+D:\VS code\code\LibrarySystem\obj\Debug\net6.0\LibrarySystem.csproj.CoreCompileInputs.cache
+D:\VS code\code\LibrarySystem\bin\Debug\net6.0\LibrarySystem.exe
+D:\VS code\code\LibrarySystem\bin\Debug\net6.0\LibrarySystem.deps.json
+D:\VS code\code\LibrarySystem\bin\Debug\net6.0\LibrarySystem.runtimeconfig.json
+D:\VS code\code\LibrarySystem\bin\Debug\net6.0\LibrarySystem.dll
+D:\VS code\code\LibrarySystem\bin\Debug\net6.0\LibrarySystem.pdb
+D:\VS code\code\LibrarySystem\obj\Debug\net6.0\LibrarySystem.dll
+D:\VS code\code\LibrarySystem\obj\Debug\net6.0\refint\LibrarySystem.dll
+D:\VS code\code\LibrarySystem\obj\Debug\net6.0\LibrarySystem.pdb
+D:\VS code\code\LibrarySystem\obj\Debug\net6.0\LibrarySystem.genruntimeconfig.cache
+D:\VS code\code\LibrarySystem\obj\Debug\net6.0\ref\LibrarySystem.dll
